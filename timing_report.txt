@@ -1,0 +1,47 @@
+Startpoint: reg_A
+Endpoint: reg_B
+Path Group: clk_core
+Slack: -0.35
+Status: VIOLATED
+
+Startpoint: reg_C
+Endpoint: reg_D
+Path Group: clk_core
+Slack: 0.72
+Status: MET
+
+Startpoint: reg_E
+Endpoint: reg_F
+Path Group: clk_mem
+Slack: -1.20
+Status: VIOLATED
+
+Startpoint: reg_G
+Endpoint: reg_H
+Path Group: clk_core
+Slack: 0.15
+Status: MET
+
+Startpoint: reg_I
+Endpoint: reg_J
+Path Group: clk_mem
+Slack: -0.05
+Status: VIOLATED
+
+Startpoint: reg_K
+Endpoint: reg_L
+Path Group: clk_io
+Slack: 0.40
+Status: MET
+
+Startpoint: reg_M
+Endpoint: reg_N
+Path Group: clk_io
+Slack: -0.60
+Status: VIOLATED
+
+Startpoint: reg_O
+Endpoint: reg_P
+Path Group: clk_core
+Slack: 1.05
+Status: MET
